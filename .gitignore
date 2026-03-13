@@ -1,0 +1,26 @@
+# ENV FILES
+.env
+.env.*
+
+# NODE
+node_modules/
+npm-debug.log*
+
+# PYTHON
+venv/
+__pycache__/
+*.pyc
+
+# LOG FILES
+*.log
+error.txt
+out.txt
+seed.log
+
+# BUILD FILES
+dist/
+build/
+
+# OS FILES
+.DS_Store
+Thumbs.db
